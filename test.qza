@@ -1,0 +1,22 @@
+system {
+    name = "Test System"
+    cutoff_energy = 30.0
+    functional = "Quarizon"
+
+
+
+    lattice_vectors = [
+        [5.0, 0.0, 0.0],
+        [0.0, 5.0, 0.0],
+        [0.0, 0.0, 5.0]
+    ]
+}
+
+electrons {
+    diagonalization = "lobpcg"
+}
+
+atoms {
+    "Si" [0.0, 0.0, 0.0]
+    "Si" [0.25, 0.25, 0.25]
+}

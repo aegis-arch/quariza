@@ -1,0 +1,27 @@
+system {
+    name = "H2 Molecule Optimization"
+    cutoff_energy = 20.0
+    functional = "LDA"
+    lattice_vectors = [
+        [20.0, 0.0, 0.0],
+        [0.0, 20.0, 0.0],
+        [0.0, 0.0, 20.0]
+    ]
+}
+
+electrons {
+    mixing_beta = 0.5
+    diagonalization = "lobpcg"
+}
+
+atoms {
+    "H" [9.1, 10.0, 10.0]
+    "H" [10.9, 10.0, 10.0]
+}
+
+optimization {
+    optimize = true
+    force_tolerance = 1e-3
+    max_iterations = 20
+    learning_rate = 0.5
+}
